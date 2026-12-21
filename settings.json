@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "DonutRewind.aternos.me",
+    "ip": "donutrewind.aternos.me",
     "port": 32012,
     "version": "1.21.1"
   },
